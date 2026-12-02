@@ -1,0 +1,10 @@
+#!name=腾讯视频去广告
+#!desc=去除腾讯视频播放前/暂停广告
+#!author=ZenmoFeiShi
+#!category=广告拦截
+
+[Script]
+http-response ^https?:\/\/<vv\.video\.qq\.com|\w+\.qq\.com>\/<路径> script-path=https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/<脚本>.js, requires-body=true, timeout=60, tag=腾讯视频去广告
+
+[MITM]
+hostname = %APPEND% vv.video.qq.com, ugcbsy.qq.com, <其他 hostname 照抄>
